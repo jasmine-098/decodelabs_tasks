@@ -1,0 +1,780 @@
+/* ================= RESET ================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+/* ================= BODY ================= */
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:#f7f1eb;
+    color:#4b3128;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar{
+    width:100%;
+    padding:24px 8%;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    position:absolute;
+    top:0;
+    left:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:24px;
+    color:white;
+    font-family:'Playfair Display', serif;
+    letter-spacing:2px;
+}
+
+.nav-links{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    color:#f6c7b6;
+}
+
+/* ================= HERO ================= */
+
+.contact-hero{
+    min-height:73vh;
+
+    background:
+    linear-gradient(rgba(44,30,25,0.58),
+    rgba(44,30,25,0.58)),
+    url('hero.jpg');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+    padding:95px 8% 45px;
+
+    position:relative;
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+    max-width:780px;
+}
+
+.small-title{
+    color:#ffe3d5;
+    letter-spacing:3px;
+    font-size:13px;
+    margin-bottom:18px;
+}
+
+.hero-content h1{
+    font-size:64px;
+    line-height:76px;
+    color:white;
+    font-family:'Playfair Display', serif;
+    margin-bottom:20px;
+}
+
+.hero-text{
+    color:#f3e7e1;
+    line-height:30px;
+    font-size:17px;
+    max-width:700px;
+    margin:0 auto;
+}
+
+/* ================= CONTACT CARDS ================= */
+
+.contact-cards{
+    padding:70px 8% 0;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+
+    position:relative;
+    z-index:10;
+}
+
+.contact-card{
+    background:white;
+    border-radius:25px;
+    padding:40px 30px;
+
+    text-align:center;
+
+    box-shadow:0 15px 35px rgba(0,0,0,0.08);
+
+    transition:0.4s;
+}
+
+.contact-card:hover{
+    transform:translateY(-8px);
+}
+
+.icon-box{
+    width:70px;
+    height:70px;
+
+    margin:auto;
+    margin-bottom:20px;
+
+    border-radius:50%;
+    background:#fff2ea;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.icon-box i{
+    font-size:24px;
+    color:#d88d74;
+}
+
+.contact-card h3{
+    font-size:24px;
+    margin-bottom:12px;
+    font-family:'Playfair Display', serif;
+}
+
+.contact-card p{
+    color:#7d655c;
+    line-height:28px;
+}
+
+/* ================= MAIN CONTACT ================= */
+
+.main-contact{
+    padding:120px 8%;
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:70px;
+    align-items:center;
+}
+
+.section-tag{
+    color:#b78674;
+    letter-spacing:2px;
+    margin-bottom:15px;
+}
+
+.contact-left h2{
+    font-size:58px;
+    line-height:70px;
+    font-family:'Playfair Display', serif;
+    margin-bottom:25px;
+}
+
+.contact-description{
+    color:#7a645b;
+    line-height:32px;
+    margin-bottom:40px;
+}
+
+.info-list{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+.info-item{
+    display:flex;
+    gap:18px;
+    align-items:flex-start;
+}
+
+.info-item i{
+    font-size:20px;
+    color:#d88d74;
+    margin-top:5px;
+}
+
+.info-item h4{
+    margin-bottom:5px;
+}
+
+.info-item p{
+    color:#7a645b;
+}
+
+/* ================= FORM ================= */
+
+.contact-form-box{
+    background:white;
+    padding:45px;
+    border-radius:30px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,0.06);
+}
+
+.input-row{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:18px;
+}
+
+.contact-form-box input,
+.contact-form-box textarea{
+    width:100%;
+    padding:18px 20px;
+    border:none;
+    outline:none;
+
+    background:#faf5f1;
+    border-radius:15px;
+
+    margin-bottom:18px;
+
+    font-family:'Poppins', sans-serif;
+}
+
+.contact-form-box textarea{
+    height:160px;
+    resize:none;
+}
+
+.contact-form-box button{
+    padding:16px 30px;
+
+    border:none;
+    border-radius:50px;
+
+    background:#f6c7b6;
+    color:#4b3128;
+
+    font-weight:600;
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.contact-form-box button:hover{
+    background:#4b3128;
+    color:white;
+}
+
+/* ================= INSTAGRAM SHOWCASE ================= */
+
+.insta-showcase {
+    padding: 100px 8%;
+    background: linear-gradient(135deg, #fff8f3 0%, #fff4ec 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.insta-showcase::before {
+    content: "🌸";
+    font-size: 250px;
+    position: absolute;
+    bottom: -50px;
+    right: -50px;
+    opacity: 0.04;
+    pointer-events: none;
+    transform: rotate(-15deg);
+}
+
+.insta-showcase::after {
+    content: "☕";
+    font-size: 180px;
+    position: absolute;
+    top: -30px;
+    left: -40px;
+    opacity: 0.04;
+    pointer-events: none;
+    transform: rotate(10deg);
+}
+
+.insta-header {
+    text-align: center;
+    margin-bottom: 60px;
+    position: relative;
+    z-index: 2;
+}
+
+.insta-tag {
+    color: #d6927d;
+    font-size: 13px;
+    letter-spacing: 2px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.insta-header h2 {
+    font-size: 52px;
+    font-family: 'Playfair Display', serif;
+    color: #4b3128;
+    margin-bottom: 20px;
+}
+
+.insta-header h2 .highlight {
+    position: relative;
+    display: inline-block;
+}
+
+.insta-header h2 .highlight::after {
+    content: '';
+    position: absolute;
+    bottom: 8px;
+    left: 0;
+    width: 100%;
+    height: 10px;
+    background: rgba(246, 199, 182, 0.4);
+    border-radius: 10px;
+    z-index: -1;
+}
+
+.insta-description {
+    color: #7f665d;
+    font-size: 16px;
+    line-height: 1.6;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.insta-description strong {
+    color: #d6927d;
+}
+
+/* MOSAIC GRID */
+
+.insta-mosaic {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 50px;
+    position: relative;
+    z-index: 2;
+}
+
+.mosaic-item {
+    position: relative;
+    border-radius: 24px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.mosaic-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s ease;
+}
+
+.item-1 {
+    grid-column: span 2;
+    height: 280px;
+}
+
+.item-2,
+.item-3 {
+    height: 280px;
+}
+
+.item-4,
+.item-6 {
+    height: 240px;
+}
+
+.item-5 {
+    grid-column: span 2;
+    height: 240px;
+}
+
+.mosaic-item .overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(75, 49, 40, 0.75);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+    opacity:0;
+    transition:0.4s;
+    color:white;
+}
+
+.mosaic-item .overlay i{
+    font-size:32px;
+    color:#f6c7b6;
+}
+
+.mosaic-item .overlay span{
+    font-size:14px;
+    letter-spacing:1px;
+}
+
+.mosaic-item:hover .overlay{
+    opacity:1;
+}
+
+.mosaic-item:hover img{
+    transform:scale(1.05);
+}
+
+/* CTA */
+
+.insta-cta{
+    text-align:center;
+    position:relative;
+    z-index:2;
+}
+
+.insta-btn{
+    display:inline-flex;
+    align-items:center;
+    gap:12px;
+
+    background:#4b3128;
+    color:white;
+
+    padding:16px 38px;
+
+    border-radius:50px;
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:0.3s;
+}
+
+.insta-btn:hover{
+    transform:translateY(-3px);
+    background:#36221c;
+}
+
+/* ================= FOOTER ================= */
+
+.footer {
+    background: #171312;
+    padding: 40px 8% 20px;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.footer-left {
+    flex: 1;
+    min-width: 280px;
+}
+
+.footer-tag {
+    color: #c6907d;
+    letter-spacing: 3px;
+    font-size: 11px;
+    margin-bottom: 12px;
+}
+
+.footer-left h2 {
+    font-size: 38px;
+    line-height: 48px;
+    font-family: 'Playfair Display', serif;
+    color: #d7d1cd;
+    margin-bottom: 15px;
+    max-width: 520px;
+}
+
+.footer-description {
+    color: #d7d1cd;
+    line-height: 26px;
+    max-width: 500px;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+/* SUBSCRIBE */
+
+.subscribe-box {
+    display: flex;
+    align-items: center;
+    background: rgb(225, 212, 212);
+    border-radius: 16px;
+    overflow: hidden;
+    max-width: 420px;
+    margin-bottom: 25px;
+}
+
+.subscribe-box input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 12px 18px;
+    font-size: 14px;
+    background: transparent;
+}
+
+.subscribe-box button {
+    border: none;
+    background: #d4b4a5;
+    color: #4b3128;
+    padding: 12px 24px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+    font-size: 13px;
+}
+
+/* SOCIALS */
+.footer-socials {
+    display: flex;
+    gap: 14px;
+}
+
+.footer-socials a {
+    width: 40px;
+    height: 40px;
+    background: rgb(225, 212, 212);
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-decoration: none;
+    color: #4b3128;
+
+    transition: 0.3s;
+}
+
+.footer-socials a:hover {
+    background: #f6c7b6;
+    transform: translateY(-3px);
+}
+
+/* RIGHT */
+
+.footer-right {
+    flex: 1;
+    min-width: 260px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.footer-box {
+    background: rgb(225, 212, 212);
+    padding: 16px 20px;
+    border-radius: 20px;
+}
+
+.footer-box h3 {
+    font-size: 20px;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 12px;
+    color: #4b3128;
+
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.footer-box h3 i {
+    color: #d6927d;
+}
+
+.footer-box p {
+    color: #7d655c;
+    line-height: 26px;
+    font-size: 14px;
+}
+
+/* BOTTOM */
+
+.footer-bottom {
+    margin-top: 30px;
+    padding-top: 18px;
+
+    border-top: 1px solid rgba(255,255,255,0.08);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 15px;
+}
+
+.footer-bottom p {
+    color: #8f817a;
+    font-size: 12px;
+}
+
+.bottom-links {
+    display: flex;
+    gap: 20px;
+}
+
+.bottom-links a {
+    text-decoration: none;
+    color: #b9aaa2;
+    transition: 0.3s;
+    font-size: 12px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:900px){
+
+    .hero-content h1{
+        font-size:52px;
+        line-height:62px;
+    }
+
+    .main-contact{
+        grid-template-columns:1fr;
+    }
+
+    .contact-left h2{
+        font-size:44px;
+        line-height:58px;
+    }
+
+    .insta-header h2{
+        font-size:42px;
+    }
+
+    .insta-mosaic{
+        gap:12px;
+    }
+
+    .item-1,
+    .item-2,
+    .item-3{
+        height:220px;
+    }
+
+    .item-4,
+    .item-5,
+    .item-6{
+        height:200px;
+    }
+
+    .footer-left h2{
+        font-size:32px;
+        line-height:42px;
+    }
+
+    .footer-top{
+        gap:40px;
+    }
+}
+
+@media(max-width:800px){
+
+    .insta-showcase{
+        padding:70px 6%;
+    }
+
+    .insta-header h2{
+        font-size:34px;
+    }
+
+    .insta-mosaic{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .item-1,
+    .item-2,
+    .item-3,
+    .item-4,
+    .item-5,
+    .item-6{
+        grid-column:span 1;
+        height:200px;
+    }
+}
+
+@media(max-width:700px){
+
+    .nav-links{
+        display:none;
+    }
+
+    .hero-content h1{
+        font-size:38px;
+        line-height:48px;
+    }
+
+    .hero-text{
+        font-size:16px;
+        line-height:28px;
+    }
+
+    .input-row{
+        grid-template-columns:1fr;
+    }
+
+    .footer{
+        padding:30px 6% 15px;
+    }
+
+    .subscribe-box{
+        flex-direction:column;
+    }
+
+    .subscribe-box input,
+    .subscribe-box button{
+        width:100%;
+        text-align:center;
+    }
+
+    .footer-bottom{
+        flex-direction:column;
+        text-align:center;
+    }
+}
+
+@media(max-width:500px){
+
+    .insta-header h2{
+        font-size:28px;
+    }
+
+    .insta-mosaic{
+        gap:10px;
+    }
+
+    .item-1,
+    .item-2,
+    .item-3,
+    .item-4,
+    .item-5,
+    .item-6{
+        height:160px;
+    }
+
+    .insta-btn{
+        padding:12px 28px;
+        font-size:14px;
+    }
+}
